@@ -1493,3 +1493,24 @@ section {
   padding-left: 35px;
 }
 }
+
+/* Repositório privado */
+.btn-projeto-privado {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: default;
+}
+
+.btn-projeto-privado i {
+  font-size: 0.8rem;
+}

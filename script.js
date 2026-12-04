@@ -38,6 +38,20 @@ const projetos = {
     "assets/img-moniquehellen/responsivo.png",
     "assets/img-moniquehellen/whatsapp.png",
   ]
+
+},
+
+"ihago-store": {
+  titulo: "Ihago Store",
+  imagens: [
+    "assets/img-ihago-store/inicio.png",
+    "assets/img-ihago-store/catalogo.png",
+    "assets/img-ihago-store/iPhones.png",
+    "assets/img-ihago-store/Macbooks.png",
+    "assets/img-ihago-store/iPhoneDuo.png",
+    "assets/img-ihago-store/AirPods.png",
+    
+  ]
 },
 };
 
